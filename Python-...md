@@ -8,8 +8,7 @@
 ***
 
 下载豆瓣惊悚类电影60部的电影海报，以电影的名字作为图片名。
-``
-import json
+`import json
 import requests
 
 TargetUrl = 'https://m.douban.com/rexxar/api/v2/movie/recommend'
@@ -40,4 +39,4 @@ for Key_Value in img_url:
         print(img_url)
         img = requests.get(img_url)
         with open(f"C:/Users/Admin/pythonProject1/pic/{img_name}.jpg", "wb") as f:
-            f.write(img.content)
+            f.write(img.content)`
