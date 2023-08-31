@@ -7,7 +7,7 @@
 
 ***
 
-``下载豆瓣惊悚类电影60部的电影海报，以电影的名字作为图片名。
+下载豆瓣惊悚类电影60部的电影海报，以电影的名字作为图片名。
 
 import re
 import os
@@ -45,5 +45,3 @@ for Key_Value in img_url:
         # img = requests.get(img_url)
         # with open(f"C:/Users/Admin/pythonProject1/pic/{img_name}.jpg", "wb") as f:
         #     f.write(img.content)
-
-`
