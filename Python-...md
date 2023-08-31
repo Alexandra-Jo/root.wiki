@@ -36,5 +36,5 @@
 `        img_name = Key_Value["title"]`  
 `        print(img_url)`  
 `        img = requests.get(img_url)`  
-`        with open(f"C:/Users/Admin/pythonProject1/pic/{img_name}.jpg", "wb") as f:`  
+`        with open(f"C:/{img_name}.jpg", "wb") as f:`  
 `            f.write(img.content)`  
