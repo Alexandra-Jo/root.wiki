@@ -4,7 +4,8 @@
 * [About Python](https://www.baidu.com)
 * [About Python](https://www.baidu.com)
 1. [About Python](https://www.baidu.com)
-`# 下载豆瓣惊悚类电影60部的电影海报，以电影的名字作为图片名。
+`
+下载豆瓣惊悚类电影60部的电影海报，以电影的名字作为图片名。
 
 import re
 import os
