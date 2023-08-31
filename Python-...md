@@ -28,9 +28,9 @@ res = requests.get(TargetUrl,
                    },
                    headers={
                        # "Host": "<calculated when request is sent>",
-                       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36 Edg/116.0.1938.62",
+                       "User-Agent": "",
                        "Referer": "https://movie.douban.com/explore",
-                       "cookie": "bid=3jBYwXN0Npw"
+                       "cookie": ""
                             }
                    )
 
