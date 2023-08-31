@@ -1,7 +1,7 @@
-# **[About Python](https://www.baidu.com)**
-## _[About Python](https://www.baidu.com)_
-### [About Python](https://www.baidu.com)
-* [About Python](https://www.baidu.com)
+# **[About Python](https://github.com/Alexandra-Jo/root/wiki/Python-..)**
+## _[About Python](https://github.com/Alexandra-Jo/root/wiki/Python-..)_
+### [About Python](https://github.com/Alexandra-Jo/root/wiki/Python-..)
+* [About Python](https://github.com/Alexandra-Jo/root/wiki/Python-..)
 1. 下载豆瓣惊悚类电影60部的电影海报，以电影的名字作为图片名
  
 ***
